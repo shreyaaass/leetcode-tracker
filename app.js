@@ -317,6 +317,15 @@ function renderTopics({ unique }) {
 }
 
 const openDays = new Set();
+// Buttons on every plan row, so any problem can be marked whatever day you're on.
+function rowActions(p) {
+  if (!p.entry?.firstSolved || p.status === 'due' || p.status === 'overdue') return actionBtns(p.slug, !!p.entry?.firstSolved);
+  const loggedToday = p.entry.history?.some((h) => h.date === S.today && h.type !== 'practice');
+  return loggedToday && p.status !== 'shaky'
+    ? `<div class="actions"><button class="btn sm bad" data-act="struggled" data-slug="${esc(p.slug)}" title="Rate today's solve as a struggle">Struggled?</button></div>`
+    : '';
+}
+
 function renderPlan({ days }) {
   const q = $('#fSearch').value.trim().toLowerCase();
   const fd = $('#fDiff').value, fs = $('#fStatus').value, ft = $('#fTopic').value;
@@ -334,7 +343,7 @@ function renderPlan({ days }) {
     return `<details class="day${d.day === cur ? ' current' : ''}${doneN === d.problems.length ? ' complete' : ''}" data-day="${d.day}" ${open ? 'open' : ''}>
       <summary><span class="d-name">Day ${d.day}</span><span class="d-topic">${esc(d.topic || [...new Set(d.problems.map((p) => p.subtopic))].join(' · '))}</span><span class="d-count">${doneN}/${d.problems.length}</span></summary>
       <div class="table-scroll"><table>
-        <thead><tr><th>#</th><th>Problem</th><th>Difficulty</th><th>Subtopic</th><th>Status</th><th>Solved</th><th>Next revision</th></tr></thead>
+        <thead><tr><th>#</th><th>Problem</th><th>Difficulty</th><th>Subtopic</th><th>Status</th><th>Solved</th><th>Next revision</th><th></th></tr></thead>
         <tbody>${items.map((p) => `<tr class="clickable" data-slug="${esc(p.slug)}">
           <td class="muted">${p.id || ''}</td>
           <td class="t-title"><a href="${p.url}" target="_blank" rel="noopener">${esc(p.title)}</a>${noteBadge(p.slug)}${p.notFound ? '<span class="tag" title="Not on LeetCode — mark it by hand. If it is on LeetCode under another name, add a \'slug\' or \'url\' in plan.json.">manual</span>' : ''}</td>
@@ -343,6 +352,7 @@ function renderPlan({ days }) {
           <td>${statusBadge(p.status)}</td>
           <td class="muted">${fmtDate(p.entry?.firstSolved)}</td>
           <td class="${p.status === 'overdue' ? 'c-hard' : p.status === 'due' ? 'c-medium' : 'muted'}">${p.entry?.nextRevision ? `${fmtDate(p.entry.nextRevision)} <span class="small">(${relDays(p.entry.nextRevision)})</span>` : '—'}</td>
+          <td class="t-actions">${rowActions(p)}</td>
         </tr>`).join('')}</tbody>
       </table></div>
     </details>`;
