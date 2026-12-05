@@ -65,13 +65,13 @@
     "m:left-rotate-an-array-by-one-place": {
       "firstSolved": "2026-12-05",
       "level": 0,
-      "nextRevision": "2026-12-19",
+      "nextRevision": "2026-12-09",
       "lastActivity": "2026-12-05",
       "history": [
         {
           "date": "2026-12-05",
           "type": "solve",
-          "rating": "good",
+          "rating": "struggled",
           "source": "manual"
         }
       ],
