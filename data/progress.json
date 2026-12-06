@@ -151,6 +151,21 @@
         }
       ],
       "notes": ""
+    },
+    "m:second-largest-element-in-an-array-without-sorting": {
+      "firstSolved": "2026-12-06",
+      "level": 0,
+      "nextRevision": "2026-12-20",
+      "lastActivity": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
