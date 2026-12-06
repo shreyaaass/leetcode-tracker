@@ -211,6 +211,21 @@
         }
       ],
       "notes": ""
+    },
+    "single-number": {
+      "firstSolved": "2026-12-06",
+      "level": 0,
+      "nextRevision": "2026-12-10",
+      "lastActivity": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "solve",
+          "rating": "struggled",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
