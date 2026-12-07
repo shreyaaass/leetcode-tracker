@@ -226,6 +226,21 @@
         }
       ],
       "notes": ""
+    },
+    "m:longest-subarray-with-sum-k-positives-negatives": {
+      "firstSolved": "2026-12-07",
+      "level": 0,
+      "nextRevision": "2026-12-11",
+      "lastActivity": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "solve",
+          "rating": "struggled",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
