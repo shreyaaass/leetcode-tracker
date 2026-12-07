@@ -256,6 +256,21 @@
         }
       ],
       "notes": ""
+    },
+    "sort-colors": {
+      "firstSolved": "2026-12-07",
+      "level": 0,
+      "nextRevision": "2026-12-21",
+      "lastActivity": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
