@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSync": "2026-12-05T16:33:11.578Z",
+  "lastSync": "2026-12-07T18:22:16.289Z",
   "problems": {
     "m:selection-sort": {
       "firstSolved": "2026-11-25",
@@ -94,15 +94,21 @@
     },
     "move-zeroes": {
       "firstSolved": "2026-12-05",
-      "level": 0,
-      "nextRevision": "2026-12-09",
-      "lastActivity": "2026-12-05",
+      "level": 1,
+      "nextRevision": "2027-01-06",
+      "lastActivity": "2026-12-07",
       "history": [
         {
           "date": "2026-12-05",
           "type": "solve",
           "rating": "struggled",
           "source": "manual"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "revise",
+          "rating": "good",
+          "source": "sync"
         }
       ],
       "notes": ""
