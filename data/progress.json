@@ -343,6 +343,21 @@
         }
       ],
       "notes": ""
+    },
+    "next-permutation": {
+      "firstSolved": "2026-12-10",
+      "level": 0,
+      "nextRevision": "2026-12-14",
+      "lastActivity": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "solve",
+          "rating": "struggled",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
