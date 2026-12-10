@@ -358,6 +358,21 @@
         }
       ],
       "notes": ""
+    },
+    "m:leaders-in-an-array-problem": {
+      "firstSolved": "2026-12-10",
+      "level": 0,
+      "nextRevision": "2026-12-24",
+      "lastActivity": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
