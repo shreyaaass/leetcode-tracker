@@ -397,6 +397,21 @@
         }
       ],
       "notes": ""
+    },
+    "longest-consecutive-sequence": {
+      "firstSolved": "2026-12-13",
+      "level": 0,
+      "nextRevision": "2026-12-17",
+      "lastActivity": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "solve",
+          "rating": "struggled",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
