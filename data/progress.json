@@ -25,13 +25,19 @@
     },
     "m:bubble-sort": {
       "firstSolved": "2026-11-25",
-      "level": 0,
-      "nextRevision": "2026-12-09",
-      "lastActivity": "2026-11-25",
+      "level": 1,
+      "nextRevision": "2027-01-12",
+      "lastActivity": "2026-12-13",
       "history": [
         {
           "date": "2026-11-25",
           "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        },
+        {
+          "date": "2026-12-13",
+          "type": "revise",
           "rating": "good",
           "source": "manual"
         }
