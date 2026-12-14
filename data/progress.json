@@ -445,6 +445,21 @@
         }
       ],
       "notes": ""
+    },
+    "rotate-image": {
+      "firstSolved": "2026-12-14",
+      "level": 0,
+      "nextRevision": "2026-12-28",
+      "lastActivity": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
