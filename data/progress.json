@@ -416,14 +416,20 @@
     "set-matrix-zeroes": {
       "firstSolved": "2026-12-13",
       "level": 0,
-      "nextRevision": "2026-12-27",
-      "lastActivity": "2026-12-13",
+      "nextRevision": "2026-12-18",
+      "lastActivity": "2026-12-14",
       "history": [
         {
           "date": "2026-12-13",
           "type": "solve",
           "rating": "good",
           "source": "sync"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "revise",
+          "rating": "struggled",
+          "source": "manual"
         }
       ],
       "notes": ""
