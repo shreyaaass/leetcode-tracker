@@ -376,14 +376,20 @@
     },
     "next-permutation": {
       "firstSolved": "2026-12-10",
-      "level": 0,
-      "nextRevision": "2026-12-14",
-      "lastActivity": "2026-12-10",
+      "level": 1,
+      "nextRevision": "2027-01-13",
+      "lastActivity": "2026-12-14",
       "history": [
         {
           "date": "2026-12-10",
           "type": "solve",
           "rating": "struggled",
+          "source": "manual"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "revise",
+          "rating": "good",
           "source": "manual"
         }
       ],
