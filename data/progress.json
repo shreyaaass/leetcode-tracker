@@ -505,6 +505,21 @@
         }
       ],
       "notes": ""
+    },
+    "m:recursive-insertion-sort": {
+      "firstSolved": "2026-12-16",
+      "level": 0,
+      "nextRevision": "2026-12-30",
+      "lastActivity": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
