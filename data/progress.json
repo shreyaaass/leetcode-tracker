@@ -550,6 +550,21 @@
         }
       ],
       "notes": ""
+    },
+    "m:subarray-with-maximum-subarray-sum-extended-version": {
+      "firstSolved": "2026-12-16",
+      "level": 0,
+      "nextRevision": "2026-12-30",
+      "lastActivity": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "type": "solve",
+          "rating": "good",
+          "source": "manual"
+        }
+      ],
+      "notes": ""
     }
   }
 }
